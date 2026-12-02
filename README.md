@@ -53,7 +53,7 @@ CPTG is not a tunable halo-component model. In the framework, the additional res
 
 | Featured resource | Why it matters |
 |---|---|
-| **[CPTG SkyPi CMB Workbench v3.9](https://github.com/CLG2025/CPTG/releases/tag/v3.9)** | Windows workbench for high-resolution Planck sky maps, angular-power spectra, residuals, and fixed-geometry comparison coordinates. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v3.9/CPTG_SkyPi_Installer.zip)** · [Companion paper](https://doi.org/10.5281/zenodo.24098399). |
+| **[CPTG SkyPi CMB Workbench v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** | Windows workbench for high-resolution Planck sky maps, angular-power spectra, residuals, and fixed-geometry comparison coordinates. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Companion paper](https://doi.org/10.5281/zenodo.24098399). |
 | **[CPTG SPARC Galaxy Workbench v1.14](https://github.com/CLG2025/CPTG/releases/tag/v1.14)** | Windows workbench for resolved galaxy rotation curves, six-curve profiles, geometric/material mass ratios, and Structural Mode N. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v1.14/CPTG_SPARC_Workbench_v1.14.zip)** · [153-galaxy study](https://doi.org/10.5281/zenodo.23452615). |
 | **[Current geometric π branch](https://doi.org/10.5281/zenodo.24097548)** | The current cosmological comparison-coordinate construction, with the [π comparison-field report](https://doi.org/10.5281/zenodo.24097997) as a distinct technical reference. |
 | **[Cross-regime gravitational law](https://doi.org/10.5281/zenodo.23290373)** | Applications across galaxies, pressure-supported clusters, and compact objects under the declared source-response architecture. |
@@ -149,7 +149,7 @@ Recent additions to the public research record are summarized here; each item li
 | **Current π geometry** | [Cosmological Comparison Coordinates](https://doi.org/10.5281/zenodo.24097548): updated technical reference for the native π branch and its comparison coordinates. |
 | **π comparison field** | [π comparison-field report](https://doi.org/10.5281/zenodo.24097997): distinct cosmological comparison-layer reference. |
 | **High-resolution CMB** | [SkyPi CMB companion paper](https://doi.org/10.5281/zenodo.24098399): map and angular-spectrum closure within the documented observational pipeline. |
-| **November 12 — software release** | [CPTG SkyPi v3.9](https://github.com/CLG2025/CPTG/releases/tag/v3.9): Windows installer and local CMB analysis workbench. |
+| **November 12 — software release** | [CPTG SkyPi v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0): Windows installer and local CMB analysis workbench. |
 | **November 18 — software release** | [CPTG SPARC Galaxy Workbench v1.14](https://github.com/CLG2025/CPTG/releases/tag/v1.14): dedicated Windows installation, six-curve rotation profiles, resolved geometric/material mass accounting, and multi-galaxy analysis. |
 
 ---
@@ -172,7 +172,7 @@ The table below is a reader-facing map of the current program. Detailed methods,
 | Hubble tension | Acoustic and luminosity endpoints derived as different projections of one native branch | [Hubble paper](https://doi.org/10.5281/zenodo.23172759) |
 | Cosmic standard ruler | Direct CMB-to-DESI acoustic-ruler comparison | [Standard Ruler](https://doi.org/10.5281/zenodo.22935182) |
 | Cosmological horizon | Native containment and projection treatment | [Horizon paper](https://doi.org/10.5281/zenodo.23172701) |
-| **CPTG SkyPi — CMB workbench** | High-resolution Planck temperature-map, angular-power, and residual comparisons using fixed π geometry and declared observational inputs | [SkyPi v3.9 installer](https://github.com/CLG2025/CPTG/releases/download/v3.9/CPTG_SkyPi_Installer.zip) · [Technical paper](https://doi.org/10.5281/zenodo.24098399) |
+| **CPTG SkyPi — CMB workbench** | High-resolution Planck temperature-map, angular-power, and residual comparisons using fixed π geometry and declared observational inputs | [SkyPi v4.0 installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip) · [Technical paper](https://doi.org/10.5281/zenodo.24098399) |
 | Earlier CMB comparison-map closure | Historical Planck/WMAP map-space closure with observed-phase inputs and null controls; reported map correlation 0.983434 | [CMB map-closure paper](https://doi.org/10.5281/zenodo.22413491) |
 | CMB Route B Option 1 | Geometry-first curvature-transport power-spectrum bridge passed CAMB, NPIPE/Plik, Planck low-ℓ, and PR4 lensing integration smoke tests; distinct from a profiled cosmological fit | Route B Option 1 validation report (June 2026) |
 | Universal nuclear-reaction theory | Four-sector foundation; PRIMAT, PArthENoPE, and PRyMordial authority chain closed/pass | [Universal nuclear theory](https://doi.org/10.5281/zenodo.22439971) |
@@ -197,9 +197,9 @@ The table below is a reader-facing map of the current program. Detailed methods,
 <td><a href="research_papers/">Open papers</a></td>
 </tr>
 <tr>
-<td><strong>CPTG SkyPi CMB Workbench v3.9</strong></td>
+<td><strong>CPTG SkyPi CMB Workbench v4.0</strong></td>
 <td>Windows CMB analysis and visualization software: fixed geometric comparison coordinates, Planck maps, TT spectra, masks, and residuals.</td>
-<td><a href="https://github.com/CLG2025/CPTG/releases/download/v3.9/CPTG_SkyPi_Installer.zip">Download installer</a> · <a href="#cptg-skypi">Scientific scope</a></td>
+<td><a href="https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip">Download installer</a> · <a href="#cptg-skypi">Scientific scope</a></td>
 </tr>
 <tr>
 <td><strong>CPTG SPARC Galaxy Workbench v1.14</strong></td>
@@ -354,11 +354,11 @@ The **[CPTG horizon paper](https://doi.org/10.5281/zenodo.23172701)** treats the
 <a id="cptg-skypi"></a>
 ### CPTG SkyPi — high-resolution Planck CMB workbench
 
-**[CPTG SkyPi v3.9](https://github.com/CLG2025/CPTG/releases/tag/v3.9)** is a Windows scientific workbench for comparing fixed CPTG π-geometry coordinates with measured Planck CMB temperature maps and angular-power spectra. It provides HEALPix full-sky maps, configurable analysis resolution and multipole limits, official FITS masking, temperature residuals, and figures and data exports. The application runs locally in a browser with a dedicated scientific Python runtime.
+**[CPTG SkyPi v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** is a Windows scientific workbench for comparing fixed CPTG π-geometry coordinates with measured Planck CMB temperature maps and angular-power spectra. It provides HEALPix full-sky maps, configurable analysis resolution and multipole limits, official FITS masking, temperature residuals, and figures and data exports. The application runs locally in a browser with a dedicated scientific Python runtime.
 
 The [SkyPi technical companion paper](https://doi.org/10.5281/zenodo.24098399) documents its high-resolution map and spectrum comparison construction. Fixed native π geometry, frozen observation-conditioned comparison factors, observed harmonic phase/location information, and the measurement operators are identified separately. Map-space correspondence is not presented as independent reconstruction of observed sky phases.
 
-**[Download Windows installer](https://github.com/CLG2025/CPTG/releases/download/v3.9/CPTG_SkyPi_Installer.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v3.9) · [Technical paper](https://doi.org/10.5281/zenodo.24098399)
+**[Download Windows installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v4.0) · [Technical paper](https://doi.org/10.5281/zenodo.24098399)
 
 The installer selects **11 mandatory Planck files** when the user presses Enter or chooses `0`. Nine additional Planck families are optional, including non-HFI full/HM/OE products and selected HFI full-frequency maps. The installer excludes HFI 857 GHz and HFI HM/OE split downloads. Planck FITS data are obtained separately; they are not included in the installer ZIP.
 
@@ -515,7 +515,7 @@ The repository contains both historical reduced-limit benchmarks and newer paper
 
 ### Reproducing SkyPi CMB comparisons
 
-Download the [CPTG SkyPi installer](https://github.com/CLG2025/CPTG/releases/download/v3.9/CPTG_SkyPi_Installer.zip), extract it, and run `INSTALL_CPTG_SKYPI.cmd` on 64-bit Windows. The installer provisions a dedicated Python environment, allows the installation drive and Planck data location to be selected, and verifies existing files before downloading missing selections. **Enter** or `0` selects only the 11 mandatory files; optional Planck products require an explicit choice.
+Download the [CPTG SkyPi installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip), extract it, and run `INSTALL_CPTG_SKYPI.cmd` on 64-bit Windows. The installer provisions a dedicated Python environment, allows the installation drive and Planck data location to be selected, and verifies existing files before downloading missing selections. **Enter** or `0` selects only the 11 mandatory files; optional Planck products require an explicit choice.
 
 For a documented comparison, preserve the source FITS and mask identities, analysis NSIDE and multipole settings, measurement-operator configuration, and exported output metadata. Consult the [SkyPi companion paper](https://doi.org/10.5281/zenodo.24098399) for interpretation of map-space and spectrum comparisons. The earlier Planck/WMAP closure procedure above is a separate historical experiment; WMAP-specific functionality is not part of the production SkyPi workbench.
 
