@@ -283,7 +283,7 @@ The following figures are original PNG exports from an audited CPTG SPARC Galaxy
 The following values refer to the published primary sample, not a guarantee for every new workbench run or the full 175-galaxy software acceptance sample.
 
 | Measurement | Result |
-|---|---:|
+|---|:---|
 | Primary SPARC galaxies | 153 |
 | Native radial measurements | 3,168 |
 | Pooled velocity RMS | 3.21234 km/s |
