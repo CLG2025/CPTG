@@ -323,7 +323,7 @@ NGC 4157 illustrates positive outer arithmetic geometric mass equivalence in a r
 
 <p align="center"><sub>NGC 1277: material inventory, combined gravitational flux equivalent and signed geometric equivalents across the measured radii.</sub></p>
 
-| Comparison feature | NGC 4157 — SPARC v1.15 | NGC 1277 — relic-galaxy study |
+| Comparison feature | NGC 4157: SPARC v1.15 | NGC 1277: relic-galaxy study |
 |---|---:|---:|
 | Dynamical support | Rotation-supported | Rotation and stellar dispersion |
 | Native radial locations | 17 | 31 |
