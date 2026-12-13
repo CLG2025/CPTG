@@ -272,12 +272,6 @@ The following figures are original PNG exports from an audited CPTG SPARC Galaxy
 
 <p align="center"><sub>NGC 4157: six-series rotation profile (left) and logarithmic acceleration residual versus radius (right). Original v1.15 exports; no smoothing or image modifications.</sub></p>
 
-<p align="center">
-  <img src="images/CPTG_SPARC_v1.15_NGC4157_signed_diagnostics.png" alt="NGC 4157 v1.15 signed gravitational diagnostic categories and native-radius locations" width="85%">
-</p>
-
-<p align="center"><sub>NGC 4157: nine signed gravitational diagnostics. The physical-field excess label denotes the weighted physical-field excess equivalent defined in the evidence dictionary.</sub></p>
-
 ##### Current CCTS research results
 
 The following values refer to the published primary sample, not a guarantee for every new workbench run or the full 175-galaxy software acceptance sample.
@@ -329,9 +323,9 @@ NGC 4157 illustrates positive outer arithmetic geometric mass equivalence in a r
 
 <p align="center"><sub>NGC 1277: material inventory, combined gravitational flux equivalent and signed geometric equivalents across the measured radii.</sub></p>
 
-| Comparison feature | NGC 4157 — SPARC v1.15 | NGC 1277 — dedicated relic-galaxy study |
+| Comparison feature | NGC 4157 — SPARC v1.15 | NGC 1277 — relic-galaxy study |
 |---|---:|---:|
-| Dynamical support | Rotation-supported | Ordered rotation and stellar dispersion |
+| Dynamical support | Rotation-supported | Rotation and stellar dispersion |
 | Native radial locations | 17 | 31 |
 | Outermost measured radius | 29.61 kpc | 6.350 kpc |
 | Structural Mode N | 2.67528 | 4.22626 |
