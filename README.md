@@ -53,15 +53,17 @@ CPTG is not a tunable halo-component model. In the framework, the additional res
 
 | Featured resource | Why it matters |
 |---|---|
-| **[CPTG SkyPi CMB Workbench v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** | Windows workbench for high-resolution Planck sky maps, angular-power spectra, residuals, and fixed-geometry comparison coordinates. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Companion paper](https://doi.org/10.5281/zenodo.24098399). |
-| **[CPTG SPARC Galaxy Workbench v1.14](https://github.com/CLG2025/CPTG/releases/tag/v1.14)** | Windows workbench for resolved galaxy rotation curves, six-curve profiles, geometric/material mass ratios, and Structural Mode N. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v1.14/CPTG_SPARC_Workbench_v1.14.zip)** · [153-galaxy study](https://doi.org/10.5281/zenodo.23452615). |
-| **[Current geometric π branch](https://doi.org/10.5281/zenodo.24097548)** | The current cosmological comparison-coordinate construction, with the [π comparison-field report](https://doi.org/10.5281/zenodo.24097997) as a distinct technical reference. |
-| **[Cross-regime gravitational law](https://doi.org/10.5281/zenodo.23290373)** | Applications across galaxies, pressure-supported clusters, and compact objects under the declared source-response architecture. |
-| **[Universal geometric nuclear-reaction theory](https://doi.org/10.5281/zenodo.22439971)** | Four-sector reaction geometry and its native-network and reduced-transport validation program. |
+| **[CPTG SkyPi CMB Workbench v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** | Windows workbench for high-resolution Planck sky maps, angular-power spectra, residuals, and fixed-geometry comparison coordinates. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Companion paper](https://doi.org/10.5281/zenodo.24098398). |
+| **[CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15)** | Local Windows workbench for the compact Coupled Curvature Transport Solution (CCTS): fresh collective reconstruction, six-series profiles, signed diagnostics, mass equivalents, and Structural Mode N. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip)** · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734). |
+| **[Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379)** | Simultaneous nonlinear gravitational reconstruction of 153 primary SPARC galaxies and 3,168 native radial measurements. |
+| **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf)** | Compact, mixed-support stellar-dynamics application of CCTS with signed gravitational suppression and post-solution Structural Mode. |
+| **[Current geometric π branch](https://doi.org/10.5281/zenodo.22426856)** | The current cosmological comparison-coordinate construction, with the [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) as a distinct technical reference. |
+| **[Cross-regime gravitational law](https://doi.org/10.5281/zenodo.23001480)** | Applications across galaxies, pressure-supported clusters, and compact objects under the declared source-response architecture. |
+| **[Universal geometric nuclear-reaction theory](https://doi.org/10.5281/zenodo.22439970)** | Four-sector reaction geometry and its native-network and reduced-transport validation program. |
 
 ### Fixed laws, constrained comparisons
 
-CPTG is tested through registered geometric equations, coefficients, and projection rules. Its native cosmological history, acoustic and luminosity projections, curvature-transport response, and nuclear source/transport prescriptions are not independently retuned to accommodate each new dataset. The same declared rules must survive their relevant comparisons; an unsuccessful comparison cannot be repaired by quietly changing those rules.
+CPTG is tested through registered geometric equations, coefficients, and projection rules. Its native cosmological history, acoustic and luminosity projections, curvature-transport response, and nuclear source/transport prescriptions are not independently retuned to accommodate each new dataset. The same declared rules must survive their relevant comparisons; an unsuccessful comparison cannot be repaired by quietly changing those rules. The compact galaxy formulation distinguishes its fixed mathematical architecture from three object-specific reduced coefficients determined against the measured, coupled gravitational configuration. The analytical reciprocal exchange normalization is set by collective balance, not by an additional fitted coefficient.
 
 Observational inputs used in support-conditioned galaxy and cluster **reconstructions** are distinguished from the fixed theory coefficients. A measured-field reconstruction is not presented as a blind baryons-only forecast. Likewise, CPTG's CMB map comparisons and spectrum/likelihood bridges are identified by the specific observables and inputs they use.
 
@@ -91,46 +93,49 @@ The evidence labels below describe **what was tested**; they are not interchange
 </tr>
 <tr>
 <td align="center"><strong>01</strong></td>
-<td><a href="https://doi.org/10.5281/zenodo.23288198"><strong>Curvature Polarization Transport Gravity: A Unified Geometric Framework for Structure, Cosmology, and Nuclear Reactions</strong></a></td>
+<td><a href="https://doi.org/10.5281/zenodo.22441038"><strong>Curvature Polarization Transport Gravity: A Unified Geometric Framework for Structure, Cosmology, and Nuclear Reactions</strong></a></td>
 <td>Parent CPTG theory: source-response structure, parent equations, scale architecture, cosmology, compact objects, and nuclear reaction geometry.</td>
 </tr>
 <tr>
 <td align="center"><strong>02</strong></td>
-<td><a href="https://doi.org/10.5281/zenodo.23290373"><strong>A New CPTG Gravitational Law — From Galaxies and Galaxy Clusters to Black Holes</strong></a></td>
+<td><a href="https://doi.org/10.5281/zenodo.23001480"><strong>A New CPTG Gravitational Law — From Galaxies and Galaxy Clusters to Black Holes</strong></a></td>
 <td>Current cross-regime gravitational law across rotation-supported galaxies, pressure-supported clusters, and compact-object reductions.</td>
 </tr>
 <tr>
 <td align="center"><strong>03</strong></td>
-<td><a href="https://doi.org/10.5281/zenodo.24097548"><strong>CPTG Geometric Pi Branch: Cosmological Comparison Coordinates</strong></a></td>
+<td><a href="https://doi.org/10.5281/zenodo.22426856"><strong>CPTG Geometric Pi Branch: Cosmological Comparison Coordinates</strong></a></td>
 <td>Current π-branch technical reference: native geometry and its acoustic, affine-luminosity, CMB, distance, lensing, BAO, and clock comparison coordinates.</td>
 </tr>
 <tr>
 <td align="center"><strong>04</strong></td>
-<td><a href="https://doi.org/10.5281/zenodo.22439971"><strong>A Universal Geometric Theory of Nuclear Reactions in CPTG</strong></a></td>
+<td><a href="https://doi.org/10.5281/zenodo.22439970"><strong>A Universal Geometric Theory of Nuclear Reactions in CPTG</strong></a></td>
 <td>Four-sector vertex → bridge → closure → saturation reaction geometry and network-validation hierarchy.</td>
 </tr>
 </table>
 
-For the prior geometric-π formulation, see the [Version II technical reference](https://doi.org/10.5281/zenodo.22907311). The separate [π comparison-field report](https://doi.org/10.5281/zenodo.24097997) documents its comparison layer.
+For the prior geometric-π formulation, see the [Version II technical reference](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG-Geometric-Pi-Branch-Cosmological-Comparison-Coordinates-v2.pdf). The separate [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) documents its comparison layer.
 
-For a less technical introduction, see **[The Science Behind CPTG: A Framework of Scales for Gravity, Structure, Cosmology, and Nuclear Reactions](https://doi.org/10.5281/zenodo.23334778)**.
+For a less technical introduction, see **[The Science Behind CPTG: A Framework of Scales for Gravity, Structure, Cosmology, and Nuclear Reactions](https://doi.org/10.5281/zenodo.22421592)**.
 
 ### Current specialized papers
 
-- **[CPTG SkyPi: Decoding the CMB — From Fixed Geometric CMB Solution to High-Resolution Planck Map and Spectrum Closure](https://doi.org/10.5281/zenodo.24098399)** — technical companion to the SkyPi workbench, distinguishing fixed π geometry from observation-conditioned inputs and measurement operations.
-- **[CPTG π Comparison Field Report](https://doi.org/10.5281/zenodo.24097997)** — additional technical treatment of the cosmological π comparison field.
-- **[The Cosmological Lithium Problem and the CPTG Lithium Solution](https://doi.org/10.5281/zenodo.22420032)** — locked complete-coordinate PRIMAT lithium-7 transport and light-element controls; distinct from the earlier commissioning result.
-- **[CPTG Primordial Light-Element Abundances: A Frozen-Output Observational Addendum](https://doi.org/10.5281/zenodo.23605265)** — unchanged helium-4 calculation compared separately with LBT and EMPRESS XV 2026 observations.
-- **[CPTG in 153 Primary SPARC Galaxies](https://doi.org/10.5281/zenodo.23452615)** — resolved, support-conditioned rotation-curve reconstructions across the primary sample.
-- **[The Milky Way Through the Lens of CPTG](https://doi.org/10.5281/zenodo.23487930)** — Galactic-scale geometric mass-equivalent comparison.
-- **[Structural Mode N in CPTG: Measuring Gravitational Organization from Galaxies to Black Holes](https://doi.org/10.5281/zenodo.23289859)** — cross-regime post-solution structural fingerprint.
-- **[Curvature-Bounded Black Holes and Compact Objects in CPTG](https://doi.org/10.5281/zenodo.23172326)** — finite compact interiors, exterior matching, mass-spin handoff, and strong-field admissibility.
-- **[CPTG GWTC-5 Compact Object and Population Validation](https://doi.org/10.5281/zenodo.23172497)** — compact-population application of the current CPTG strong-field framework.
-- **[CPTG and the Cosmic Standard Ruler: A Direct CMB-to-DESI Test of the Acoustic Projection](https://doi.org/10.5281/zenodo.22935182)** — CMB-to-DESI acoustic-ruler comparison.
-- **[CPTG Hubble-Tension Bridge](https://doi.org/10.5281/zenodo.23172759)** — acoustic and affine-luminosity projections of one native geometric history.
-- **[CPTG Cosmological Horizon Problem](https://doi.org/10.5281/zenodo.23172701)** — native-origin, geometric-containment, and acoustic-projection treatment of the horizon problem.
-- **[Geometric Nuclear Reaction Theory in CPTG: Deuterium-Proton Capture and Primordial Mass-Seven Transport](https://doi.org/10.5281/zenodo.22425309)** — commissioning-stage reaction and primordial mass-seven paper.
-- **[PRIMAT-Anchored Reduced-Graph Reachability and the Complete A=1–119 Mass-Sector Register](https://doi.org/10.5281/zenodo.22442178)** — computational companion to the universal nuclear-reaction theory.
+- **[Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379)** — current coupled galaxy formulation, collective coefficient determination, transport ablations, signed mass accounting, and post-solution structural organization.
+- **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf)** — mixed ordered and random stellar support, resolved projected kinematics, and negative geometric flux equivalents.
+
+- **[CPTG SkyPi: Decoding the CMB — From Fixed Geometric CMB Solution to High-Resolution Planck Map and Spectrum Closure](https://doi.org/10.5281/zenodo.24098398)** — technical companion to the SkyPi workbench, distinguishing fixed π geometry from observation-conditioned inputs and measurement operations.
+- **[CPTG π Comparison Field Report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf)** — additional technical treatment of the cosmological π comparison field.
+- **[The Cosmological Lithium Problem and the CPTG Lithium Solution](https://doi.org/10.5281/zenodo.22420031)** — locked complete-coordinate PRIMAT lithium-7 transport and light-element controls; distinct from the earlier commissioning result.
+- **[CPTG Primordial Light-Element Abundances: A Frozen-Output Observational Addendum](https://doi.org/10.5281/zenodo.23605264)** — unchanged helium-4 calculation compared separately with LBT and EMPRESS XV 2026 observations.
+- **[CPTG in 153 Primary SPARC Galaxies](https://doi.org/10.5281/zenodo.23452614)** — earlier resolved, support-conditioned rotation-curve reconstructions across the primary sample; distinct from the December CCTS study.
+- **[The Milky Way Through the Lens of CPTG](https://doi.org/10.5281/zenodo.23487929)** — Galactic-scale geometric mass-equivalent comparison.
+- **[Structural Mode N in CPTG: Measuring Gravitational Organization from Galaxies to Black Holes](https://doi.org/10.5281/zenodo.22436681)** — cross-regime post-solution structural fingerprint.
+- **[Curvature-Bounded Black Holes and Compact Objects in CPTG](https://doi.org/10.5281/zenodo.22424444)** — finite compact interiors, exterior matching, mass-spin handoff, and strong-field admissibility.
+- **[CPTG GWTC-5 Compact Object and Population Validation](https://doi.org/10.5281/zenodo.23172496)** — compact-population application of the current CPTG strong-field framework.
+- **[CPTG and the Cosmic Standard Ruler: A Direct CMB-to-DESI Test of the Acoustic Projection](https://doi.org/10.5281/zenodo.22935181)** — CMB-to-DESI acoustic-ruler comparison.
+- **[CPTG Hubble-Tension Bridge](https://doi.org/10.5281/zenodo.22429501)** — acoustic and affine-luminosity projections of one native geometric history.
+- **[CPTG Cosmological Horizon Problem](https://doi.org/10.5281/zenodo.22430124)** — native-origin, geometric-containment, and acoustic-projection treatment of the horizon problem.
+- **[Geometric Nuclear Reaction Theory in CPTG: Deuterium-Proton Capture and Primordial Mass-Seven Transport](https://doi.org/10.5281/zenodo.22425308)** — commissioning-stage reaction and primordial mass-seven paper.
+- **[PRIMAT-Anchored Reduced-Graph Reachability and the Complete A=1–119 Mass-Sector Register](https://doi.org/10.5281/zenodo.22442177)** — computational companion to the universal nuclear-reaction theory.
 
 ### October 2026 research milestones
 
@@ -138,19 +143,27 @@ Recent additions to the public research record are summarized here; each item li
 
 | Repository update | Paper and scope |
 |---|---|
-| **October 18** | [153-primary-SPARC-galaxy analysis](https://doi.org/10.5281/zenodo.23452615): updated resolved rotation-curve and geometric mass-equivalent study, explicitly support-conditioned. |
-| **October 20** | [Milky Way structural and mass-equivalent comparison](https://doi.org/10.5281/zenodo.23487930): Galactic-scale application with its own observational inputs and comparison assumptions. |
-| **October 22** | [The Geometric Architecture of Matter and the Cosmos](https://doi.org/10.5281/zenodo.23554957): broader synthesis of general relativity, geometric mass, and CPTG's proposed interpretation. |
-| **October 23** | [Frozen-output primordial helium addendum](https://doi.org/10.5281/zenodo.23605265): LBT and EMPRESS XV comparisons using the pre-existing helium calculation. |
+| **October 18** | [153-primary-SPARC-galaxy analysis](https://doi.org/10.5281/zenodo.23452614): updated resolved rotation-curve and geometric mass-equivalent study, explicitly support-conditioned. |
+| **October 20** | [Milky Way structural and mass-equivalent comparison](https://doi.org/10.5281/zenodo.23487929): Galactic-scale application with its own observational inputs and comparison assumptions. |
+| **October 22** | [The Geometric Architecture of Matter and the Cosmos](https://doi.org/10.5281/zenodo.23554956): broader synthesis of general relativity, geometric mass, and CPTG's proposed interpretation. |
+| **October 23** | [Frozen-output primordial helium addendum](https://doi.org/10.5281/zenodo.23605264): LBT and EMPRESS XV comparisons using the pre-existing helium calculation. |
 ### November 2026 research and software milestones
 
 | Repository update | Reference and scope |
 |---|---|
-| **Current π geometry** | [Cosmological Comparison Coordinates](https://doi.org/10.5281/zenodo.24097548): updated technical reference for the native π branch and its comparison coordinates. |
-| **π comparison field** | [π comparison-field report](https://doi.org/10.5281/zenodo.24097997): distinct cosmological comparison-layer reference. |
-| **High-resolution CMB** | [SkyPi CMB companion paper](https://doi.org/10.5281/zenodo.24098399): map and angular-spectrum closure within the documented observational pipeline. |
+| **Current π geometry** | [Cosmological Comparison Coordinates](https://doi.org/10.5281/zenodo.22426856): updated technical reference for the native π branch and its comparison coordinates. |
+| **π comparison field** | [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf): distinct cosmological comparison-layer reference. |
+| **High-resolution CMB** | [SkyPi CMB companion paper](https://doi.org/10.5281/zenodo.24098398): map and angular-spectrum closure within the documented observational pipeline. |
 | **November 12 — software release** | [CPTG SkyPi v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0): Windows installer and local CMB analysis workbench. |
 | **November 18 — software release** | [CPTG SPARC Galaxy Workbench v1.14](https://github.com/CLG2025/CPTG/releases/tag/v1.14): dedicated Windows installation, six-curve rotation profiles, resolved geometric/material mass accounting, and multi-galaxy analysis. |
+
+### December 2026 research and software milestones
+
+| Repository update | Reference and scope |
+|---|---|
+| **Compact coupled galaxy formulation** | [CCTS paper](https://doi.org/10.5281/zenodo.25107379): simultaneous field reconstruction, three object-specific coefficients, reciprocal exchange and directional transport, signed mass equivalents, and 153-galaxy validation. |
+| **December 13 — software release** | [CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15): fresh collective coefficient determination, nine signed diagnostic categories, flexible residual plots, and reproducible numerical evidence. |
+| **NGC 1277 relic galaxy** | [Resolved Dynamics of the Relic Galaxy NGC 1277](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf): extension to mixed stellar support with projected rotation and dispersion and signed geometric flux accounting. |
 
 ---
 
@@ -161,24 +174,25 @@ The table below is a reader-facing map of the current program. Detailed methods,
 
 | Program | Current status | Primary reference |
 |---|---|---|
-| **CPTG SPARC — Galaxy Workbench** | v1.14 supports all 175 SPARC galaxy profiles, with registered support-conditioned solutions for the primary 153-galaxy sample (3,168 resolved radial measurements), six-curve figures, geometric/material mass ratios, and Structural Mode N | [Workbench v1.14](https://github.com/CLG2025/CPTG/releases/tag/v1.14) · [153-galaxy study](https://doi.org/10.5281/zenodo.23452615) · [Gravitational law](https://doi.org/10.5281/zenodo.23290373) |
-| Milky Way | Galactic-scale geometric mass-equivalent and structural comparison using stated observational support | [Milky Way study](https://doi.org/10.5281/zenodo.23487930) |
-| Pressure-supported clusters | Seven-cluster spherical reconstruction with X-COP primary and ACCEPT sensitivity reconstruction | [Gravitational law](https://doi.org/10.5281/zenodo.23290373) |
-| Structural Mode `N` | Cross-regime post-solution structural fingerprint for galaxies, spherical clusters, and compact objects | [Structural Mode](https://doi.org/10.5281/zenodo.23289859) |
-| Finite compact objects | Finite spherical interior with required GR exterior matching; rotating quantities retained as post-solution/conditional readouts | [Compact-object paper](https://doi.org/10.5281/zenodo.23172326) |
-| GWTC-5 compact population | Current compact-population validation program | [GWTC-5 paper](https://doi.org/10.5281/zenodo.23172497) |
+| **CPTG SPARC — Galaxy Workbench** | v1.15 supports all 175 original profiles; fresh collective CCTS calculations, primary sample of 153 galaxies and 3,168 measured radii, signed diagnostics, geometric/material equivalents, and Structural Mode N | [Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15) · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734) |
+| NGC 1277 | Support-conditioned CCTS reconstruction of rotation and dispersion at 31 native radii; negative outer geometric flux equivalent with uncertainty intervals spanning zero | [NGC 1277 study](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf) |
+| Milky Way | Galactic-scale geometric mass-equivalent and structural comparison using stated observational support | [Milky Way study](https://doi.org/10.5281/zenodo.23487929) |
+| Pressure-supported clusters | Seven-cluster spherical reconstruction with X-COP primary and ACCEPT sensitivity reconstruction | [Gravitational law](https://doi.org/10.5281/zenodo.23001480) |
+| Structural Mode `N` | Cross-regime post-solution structural fingerprint for galaxies, spherical clusters, and compact objects | [Structural Mode](https://doi.org/10.5281/zenodo.22436681) |
+| Finite compact objects | Finite spherical interior with required GR exterior matching; rotating quantities retained as post-solution/conditional readouts | [Compact-object paper](https://doi.org/10.5281/zenodo.22424444) |
+| GWTC-5 compact population | Current compact-population validation program | [GWTC-5 paper](https://doi.org/10.5281/zenodo.23172496) |
 | Bullet Cluster | Public reduced merger-plane curvature-transport/lensing benchmark | Repository benchmark |
-| Native π cosmology | Current geometric π branch with fixed acoustic and affine-luminosity comparison projections | [Current π branch](https://doi.org/10.5281/zenodo.24097548) · [π comparison field](https://doi.org/10.5281/zenodo.24097997) |
-| Hubble tension | Acoustic and luminosity endpoints derived as different projections of one native branch | [Hubble paper](https://doi.org/10.5281/zenodo.23172759) |
-| Cosmic standard ruler | Direct CMB-to-DESI acoustic-ruler comparison | [Standard Ruler](https://doi.org/10.5281/zenodo.22935182) |
-| Cosmological horizon | Native containment and projection treatment | [Horizon paper](https://doi.org/10.5281/zenodo.23172701) |
-| **CPTG SkyPi — CMB workbench** | High-resolution Planck temperature-map, angular-power, and residual comparisons using fixed π geometry and declared observational inputs | [SkyPi v4.0 installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip) · [Technical paper](https://doi.org/10.5281/zenodo.24098399) |
-| Earlier CMB comparison-map closure | Historical Planck/WMAP map-space closure with observed-phase inputs and null controls; reported map correlation 0.983434 | [CMB map-closure paper](https://doi.org/10.5281/zenodo.22413491) |
+| Native π cosmology | Current geometric π branch with fixed acoustic and affine-luminosity comparison projections | [Current π branch](https://doi.org/10.5281/zenodo.22426856) · [π comparison field](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) |
+| Hubble tension | Acoustic and luminosity endpoints derived as different projections of one native branch | [Hubble paper](https://doi.org/10.5281/zenodo.22429501) |
+| Cosmic standard ruler | Direct CMB-to-DESI acoustic-ruler comparison | [Standard Ruler](https://doi.org/10.5281/zenodo.22935181) |
+| Cosmological horizon | Native containment and projection treatment | [Horizon paper](https://doi.org/10.5281/zenodo.22430124) |
+| **CPTG SkyPi — CMB workbench** | High-resolution Planck temperature-map, angular-power, and residual comparisons using fixed π geometry and declared observational inputs | [SkyPi v4.0 installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip) · [Technical paper](https://doi.org/10.5281/zenodo.24098398) |
+| Earlier CMB comparison-map closure | Historical Planck/WMAP map-space closure with observed-phase inputs and null controls; reported map correlation 0.983434 | [CMB map-closure paper](https://doi.org/10.5281/zenodo.22413490) |
 | CMB Route B Option 1 | Geometry-first curvature-transport power-spectrum bridge passed CAMB, NPIPE/Plik, Planck low-ℓ, and PR4 lensing integration smoke tests; distinct from a profiled cosmological fit | Route B Option 1 validation report (June 2026) |
-| Universal nuclear-reaction theory | Four-sector foundation; PRIMAT, PArthENoPE, and PRyMordial authority chain closed/pass | [Universal nuclear theory](https://doi.org/10.5281/zenodo.22439971) |
-| Primordial lithium-7 | Locked complete-coordinate PRIMAT mass-seven gate: +15.2943σ off → +0.915705σ on (94.01% lower absolute residual against the declared observational benchmark) | [Lithium solution](https://doi.org/10.5281/zenodo.22420032) |
-| Primordial helium-4 | Unchanged frozen Yp = 0.24576024693340703; LBT −0.030579σ and EMPRESS XV +1.390062σ (2026 observational comparisons) | [Helium addendum](https://doi.org/10.5281/zenodo.23605265) |
-| Heavy-sector reduced transport | Native PRIMAT authority through A=23; prescribed-bath register through A=119; separately qualified structural continuation through A=338 | [Computational companion](https://doi.org/10.5281/zenodo.22442178) |
+| Universal nuclear-reaction theory | Four-sector foundation; PRIMAT, PArthENoPE, and PRyMordial authority chain closed/pass | [Universal nuclear theory](https://doi.org/10.5281/zenodo.22439970) |
+| Primordial lithium-7 | Locked complete-coordinate PRIMAT mass-seven gate: +15.2943σ off → +0.915705σ on (94.01% lower absolute residual against the declared observational benchmark) | [Lithium solution](https://doi.org/10.5281/zenodo.22420031) |
+| Primordial helium-4 | Unchanged frozen Yp = 0.24576024693340703; LBT −0.030579σ and EMPRESS XV +1.390062σ (2026 observational comparisons) | [Helium addendum](https://doi.org/10.5281/zenodo.23605264) |
+| Heavy-sector reduced transport | Native PRIMAT authority through A=23; prescribed-bath register through A=119; separately qualified structural continuation through A=338 | [Computational companion](https://doi.org/10.5281/zenodo.22442177) |
 | Reaction Workbench | Active engineering and interface development | [`nuclear-reactions/`](nuclear-reactions/) |
 
 ---
@@ -202,9 +216,9 @@ The table below is a reader-facing map of the current program. Detailed methods,
 <td><a href="https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip">Download installer</a> · <a href="#cptg-skypi">Scientific scope</a></td>
 </tr>
 <tr>
-<td><strong>CPTG SPARC Galaxy Workbench v1.14</strong></td>
-<td>Local galaxy-analysis software: six-curve rotation profiles, geometric/material mass ratios, radial-acceleration diagnostics, batch analysis, Structural Mode N, and CSMI.</td>
-<td><a href="https://github.com/CLG2025/CPTG/releases/download/v1.14/CPTG_SPARC_Workbench_v1.14.zip">Download installer</a> · <a href="#cptg-sparc">Scientific scope</a></td>
+<td><strong>CPTG SPARC Galaxy Workbench v1.15</strong></td>
+<td>Local galaxy-analysis software: collective nonlinear CCTS reconstruction, fresh coefficient determination, six-series profiles, signed gravitational diagnostics, batch analysis, Structural Mode N, and CSMI.</td>
+<td><a href="https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip">Download installer</a> · <a href="#cptg-sparc">Scientific scope</a></td>
 </tr>
 <tr>
 <td><strong>Reaction Workbench</strong></td>
@@ -239,21 +253,100 @@ The compact `CPTG_academic_package.zip` remains a convenient starting point for 
 The current cross-regime gravitational program uses the same registered CPTG source-response architecture across three distinct physical regimes: rotation-supported SPARC galaxies, pressure-supported galaxy clusters, and compact objects with finite-interior constructions and required Schwarzschild/Kerr exterior matching. Each regime uses its own scale-appropriate reduction; the compact-object construction is described below.
 
 <a id="cptg-sparc"></a>
-**[CPTG SPARC Galaxy Workbench v1.14](https://github.com/CLG2025/CPTG/releases/tag/v1.14)** brings the registered radial gravitational solution together with all 175 original SPARC galaxy profiles. The workbench uses measured radii, observed rotation speeds and uncertainties, and signed gas, disk, and bulge contributions. Registered galaxy-level coefficients for the published primary sample of 153 galaxies are recovered when the corresponding input identities are verified.
+#### CPTG SPARC Galaxy Workbench v1.15
 
-The workbench provides single-galaxy and batch analysis, radial-acceleration diagnostics, material-mass reconstruction, and high-resolution **six-curve rotation profiles** comparing observed SPARC velocities, CPTG, MOND, the unit baryonic source, calibrated material force, and geometric mass-equivalent velocity. **Geometric/material mass ratios** show the resolved contributions of geometric mass equivalence and physical material inventory to the complete gravitational mass equivalent, with individual and population-level summaries. These ratios are mass-equivalent accounting quantities, not additional physical matter. Structural Mode N and CSMI are evaluated after the gravitational solution is complete.
+**[CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15)** implements the compact [Coupled Curvature Transport Solution (CCTS)](https://doi.org/10.5281/zenodo.25107379) across all 175 original SPARC galaxy profiles. Unlike v1.14's registered radial-coefficient workflow, v1.15 reconstructs the gravitational field as one spatially coupled nonlinear system across the measured radii and determines three object-specific reduced coefficients afresh against the complete configuration. The collective exchange normalization follows analytically from radial balance. The measured dynamical state establishes the individual, radially varying structural acceleration; Structural Mode N and CSMI are calculated downstream.
 
-The full Windows installer downloads the official SPARC rotation profiles and metadata and provisions the dedicated `cptg-sparc` Python environment within the common CPTG Miniforge installation. Scientific processing runs locally in a browser, with exportable figures, CSV/JSON results, and evidence packages.
+The workbench provides individual and population analyses, material inventory reconstruction, six-series rotation profiles, acceleration residuals, and nine selectable signed gravitational diagnostics. The six series distinguish observed SPARC velocities, CPTG, the fixed-$a_0$ MOND control, the signed unit-source baryonic force equivalent, physical material mass-equivalent speed, and signed arithmetic geometric mass-equivalent proxy. Negative proxies represent signed mass accounting, not reverse orbital motion. The signed weighted physical-field excess and geometric field-response equivalents are separately defined; they are not additive material inventories.
 
-For pressure-supported clusters, the same registered field architecture is evaluated through the spherical support reconstruction appropriate to the system. X-COP is the primary cluster reconstruction; ACCEPT provides an independent support-reconstruction sensitivity comparison where used.
+The MOND reference uses the same signed, unit-stellar-normalization baryonic source as CPTG, with fixed $a_0$ and the exponential interpolation function. Nonpositive net source values receive a positive numerical floor in the MOND implementation. This is a common-source control, not a conventional optimized MOND fit. The nominal material inventory separately adopts stellar disk and bulge mass-to-light ratios of 0.5 and 0.7, respectively.
 
-**[Download CPTG SPARC Windows installer](https://github.com/CLG2025/CPTG/releases/download/v1.14/CPTG_SPARC_Workbench_v1.14.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v1.14) · [153-galaxy study](https://doi.org/10.5281/zenodo.23452615)
+##### Representative v1.15 workbench figures — NGC 4157
 
-[SPARC data source](https://astroweb.case.edu/SPARC/): Lelli, McGaugh, and Schombert, *The Astronomical Journal* **152**, 157 (2016).
+The following figures are original PNG exports from an audited CPTG SPARC Galaxy Workbench v1.15 run for NGC 4157, with fresh collective coefficient determination at 17 native measured radii. The rotation and acceleration-residual figures have matching dimensions and unobstructed legends. The green MOND curve is the fixed-$a_0$ common-source control, not an optimized MOND fit.
+
+<p align="center">
+  <img src="images/CPTG_SPARC_v1.15_NGC4157_rotation_curve.png" alt="NGC 4157 v1.15 six-series rotation profile with signed geometric mass-equivalent proxy and observed SPARC error bars" width="49%">
+  <img src="images/CPTG_SPARC_v1.15_NGC4157_acceleration_residual.png" alt="NGC 4157 v1.15 logarithmic acceleration residual versus radius, including negative residuals" width="49%">
+</p>
+
+<p align="center"><sub>NGC 4157: six-series rotation profile (left) and logarithmic acceleration residual versus radius (right). Original v1.15 exports; no smoothing or image modifications.</sub></p>
+
+<p align="center">
+  <img src="images/CPTG_SPARC_v1.15_NGC4157_signed_diagnostics.png" alt="NGC 4157 v1.15 signed gravitational diagnostic categories and native-radius locations" width="85%">
+</p>
+
+<p align="center"><sub>NGC 4157: nine signed gravitational diagnostics. The physical-field excess label denotes the weighted physical-field excess equivalent defined in the evidence dictionary.</sub></p>
+
+##### Current CCTS research results
+
+The following values refer to the published primary sample, not a guarantee for every new workbench run or the full 175-galaxy software acceptance sample.
+
+| Measurement | Result |
+|---|---:|
+| Primary SPARC galaxies | 153 |
+| Native radial measurements | 3,168 |
+| Pooled velocity RMS | 3.21234 km/s |
+| Median individual-galaxy velocity RMS | 1.03508 km/s |
+| Combined χ² | 1,772.7791 |
+| χ² per measured radius | 0.559589 |
+| Logarithmic acceleration residual scatter | 0.024716 dex |
+| Mass-equivalent-weighted arithmetic geometric share at outermost radii | 77.79% |
+| Complementary material share at outermost radii | 22.21% |
+| Mean Structural Mode N | 2.201117 |
+
+At unchanged object-specific coefficients, the full coupled solution reduces the compact reference-field pooled RMS by 78.10% and combined χ² by 96.28%. These are controlled transport ablations, not a comparison of independent blind predictions. The nominal mass shares depend on the declared material-accounting convention; the unity stellar-normalization convention gives a 62.31% geometric share without altering the solved field.
+
+##### Installation and evidence
+
+The Windows installer downloads the official SPARC rotation profiles and metadata and provisions the dedicated `cptg-sparc` Python environment within the common CPTG Miniforge installation. Calculations run locally in a browser. v1.15 is substantially more computationally demanding than v1.14; a modern multicore CPU is beneficial. High-resolution figures, native-radius CSVs, JSON summaries, signed diagnostics, search records, and integrity metadata can be exported as evidence packages.
+
+**[Download CPTG SPARC Windows installer](https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v1.15) · [Software DOI](https://doi.org/10.5281/zenodo.25104734) · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Earlier 153-galaxy study](https://doi.org/10.5281/zenodo.23452614)
+
+Published GitHub installer SHA-256: `72dec97f74868c1eb8dfca290e68c86b80baa8701964570bf52c1c6c5faedf94`.
+
+[SPARC data source](https://astroweb.case.edu/SPARC/): Lelli, McGaugh, and Schombert, *The Astronomical Journal* **152**, 157 (2016), [DOI: 10.3847/0004-6256/152/6/157](https://doi.org/10.3847/0004-6256/152/6/157).
+
+#### Resolved dynamics of NGC 1277
+
+The [NGC 1277 study](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf) applies a compact coupled curvature-transport reconstruction to a relic galaxy with substantial ordered rotation and random stellar motion. Its adopted luminosity and material distributions, measured support, and luminosity-weighted projection yield a joint reconstruction of 31 rotation and 31 dispersion measurements. The reported nominal Structural Mode is 4.22626; rotation and dispersion RMS residuals are 10.31 and 18.75 km/s, respectively, with all 62 measurements within their marginal 2σ uncertainties.
+
+At the outermost measured radius (6.350 kpc), the adopted material inventory is approximately 159.64 billion solar masses and the combined gravitational flux equivalent is 115.29 billion solar masses. The nominal signed geometric flux equivalent is −44.35 billion solar masses (27.78% suppression relative to the material inventory). The uncertainty trials retain both signs; the geometric flux sensitivity range includes zero. This is a separate support-conditioned reconstruction, not part of the primary 153-galaxy SPARC sample or a standard v1.15 workbench profile.
+
+##### Contrasting gravitational organization — NGC 4157 and NGC 1277
+
+NGC 4157 illustrates positive outer arithmetic geometric mass equivalence in a rotation-supported SPARC galaxy, whereas the separate NGC 1277 reconstruction gives nominal negative outer geometric flux equivalence. The figures below retain the original scientific plots and their respective reference conventions.
+
+<p align="center">
+  <img src="images/NGC1277_six_curve_rotation.png" alt="NGC 1277 six-series projected rotation curve at all native radii and expanded outer radii" width="72%">
+</p>
+
+<p align="center"><sub>NGC 1277: six-series projected rotation representation from the dedicated relic-galaxy paper, not a standard SPARC workbench run.</sub></p>
+
+<p align="center">
+  <img src="images/NGC1277_signed_mass.png" alt="NGC 1277 radial material inventory and signed geometric mass-equivalent diagnostics" width="72%">
+</p>
+
+<p align="center"><sub>NGC 1277: material inventory, combined gravitational flux equivalent and signed geometric equivalents across the measured radii.</sub></p>
+
+| Comparison feature | NGC 4157 — SPARC v1.15 | NGC 1277 — dedicated relic-galaxy study |
+|---|---:|---:|
+| Dynamical support | Rotation-supported | Ordered rotation and stellar dispersion |
+| Native radial locations | 17 | 31 |
+| Outermost measured radius | 29.61 kpc | 6.350 kpc |
+| Structural Mode N | 2.67528 | 4.22626 |
+| Adopted material inventory (billion solar masses) | 63.85 | 159.64 |
+| Total gravitational equivalent (billion solar masses) | 245.78 | 115.29 |
+| Signed geometric equivalent (billion solar masses) | +181.93 | −44.35 |
+| Geometric equivalent / material inventory | +284.93% | −27.78% |
+
+NGC 4157 uses the spherical-equivalent readout of the solved equatorial field and the reconstructed aperture material inventory; NGC 1277 uses spherical flux integration and its enclosed material inventory. These are different declared mass-accounting conventions, not interchangeable mass measurements. Both are support-conditioned reconstructions. The NGC 1277 geometric flux sensitivity range includes zero; its nominal suppression does not establish a statistically significant negative response independently of the adopted assumptions.
+
+For pressure-supported clusters, the registered cross-regime field architecture is evaluated through the spherical support reconstruction appropriate to the system. X-COP is the primary cluster reconstruction; ACCEPT provides a support-reconstruction sensitivity comparison where used.
 
 ### Structural Mode N
 
-**[Structural Mode N](https://doi.org/10.5281/zenodo.23289859)** is a dimensionless post-solution measure of gravitational organization derived from the solved CPTG field. It is not a fit parameter, acceleration scale, morphology input, or branch selector.
+**[Structural Mode N](https://doi.org/10.5281/zenodo.22436681)** is a dimensionless post-solution measure of gravitational organization derived from the solved CPTG field. It is not a fit parameter, acceleration scale, morphology input, or branch selector.
 
 Its general form is:
 
@@ -278,7 +371,7 @@ Lower `N` places the dominant structural organization farther outward; higher `N
 
 ### Outer-slope convergence
 
-The outer-slope convergence test extends the solved galaxy field beyond the last measured SPARC radius and asks whether the reduced CPTG solution approaches its predicted far-outer trend rather than drifting arbitrarily. It is a continuation test of the solved equation, not a fit to artificial outer data.
+The earlier reduced-limit outer-slope convergence test extends the solved galaxy field beyond the last measured SPARC radius and asks whether the reduced CPTG solution approaches its predicted far-outer trend rather than drifting arbitrarily. It is a continuation test of the solved equation, not a fit to artificial outer data.
 
 <p align="center">
   <img src="images/cptg_outer_slope_convergence.png" alt="CPTG outer-slope convergence in the extended galaxy-outskirts regime" width="78%">
@@ -304,7 +397,7 @@ The current compact-object construction uses a finite physical interior and requ
 
 The compact reduction separates localized source mass from the geometric contribution to the conserved exterior gravitational charge. The present rotating quantities, including compact Structural Mode, are evaluated downstream of the closed compact state rather than being promoted to a solved general axisymmetric interior.
 
-See **[Curvature-Bounded Black Holes and Compact Objects in CPTG](https://doi.org/10.5281/zenodo.23172326)** and the **[GWTC-5 compact-population paper](https://doi.org/10.5281/zenodo.23172497)**.
+See **[Curvature-Bounded Black Holes and Compact Objects in CPTG](https://doi.org/10.5281/zenodo.22424444)** and the **[GWTC-5 compact-population paper](https://doi.org/10.5281/zenodo.23172496)**.
 
 ---
 
@@ -312,7 +405,7 @@ See **[Curvature-Bounded Black Holes and Compact Objects in CPTG](https://doi.or
 
 CPTG cosmology begins with one native geometric π branch. Acoustic, affine-luminosity, CMB, BAO, lensing, and distance quantities are comparison projections or downstream coordinates of that native geometry rather than independent cosmologies.
 
-The [current Cosmological Comparison Coordinates reference](https://doi.org/10.5281/zenodo.24097548) and its separate [π comparison-field report](https://doi.org/10.5281/zenodo.24097997) describe the updated technical construction; the prior Version II reference remains available in Start Here.
+The [current Cosmological Comparison Coordinates reference](https://doi.org/10.5281/zenodo.22426856) and its separate [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) describe the updated technical construction; the prior Version II reference remains available in Start Here.
 
 ### Native, acoustic, and affine-luminosity coordinates
 
@@ -334,7 +427,7 @@ The acoustic and affine-luminosity coordinates are fixed projections of the same
 
 ### Hubble tension
 
-The **[Hubble-tension paper](https://doi.org/10.5281/zenodo.23172759)** treats the CMB/acoustic and local luminosity determinations as different observational projections of one native CPTG history:
+The **[Hubble-tension paper](https://doi.org/10.5281/zenodo.22429501)** treats the CMB/acoustic and local luminosity determinations as different observational projections of one native CPTG history:
 
 ```text
 67.4778  <-  69.4163  ->  73.1712
@@ -345,20 +438,20 @@ The acoustic projection is compared with Planck, while the affine-luminosity pro
 
 ### Cosmic standard ruler
 
-The **[CPTG Cosmic Standard Ruler](https://doi.org/10.5281/zenodo.22935182)** carries the acoustic projection from the CMB into DESI BAO comparison coordinates. The analysis uses the CPTG acoustic ruler and DESI BAO ratios without promoting the conventional `r_drag` coordinate to a CPTG-native input. Its registered comparison reports χ² = 13.6025 for 13 BAO observables (p = 0.4024), without a DESI-specific ruler or global normalization fit.
+The **[CPTG Cosmic Standard Ruler](https://doi.org/10.5281/zenodo.22935181)** carries the acoustic projection from the CMB into DESI BAO comparison coordinates. The analysis uses the CPTG acoustic ruler and DESI BAO ratios without promoting the conventional `r_drag` coordinate to a CPTG-native input. Its registered comparison reports χ² = 13.6025 for 13 BAO observables (p = 0.4024), without a DESI-specific ruler or global normalization fit.
 
 ### Cosmological horizon
 
-The **[CPTG horizon paper](https://doi.org/10.5281/zenodo.23172701)** treats the horizon problem through native geometric containment and common-phase synchronization rather than by introducing a separate inflationary scalar-field mechanism into CPTG.
+The **[CPTG horizon paper](https://doi.org/10.5281/zenodo.22430124)** treats the horizon problem through native geometric containment and common-phase synchronization rather than by introducing a separate inflationary scalar-field mechanism into CPTG.
 
 <a id="cptg-skypi"></a>
 ### CPTG SkyPi — high-resolution Planck CMB workbench
 
 **[CPTG SkyPi v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** is a Windows scientific workbench for comparing fixed CPTG π-geometry coordinates with measured Planck CMB temperature maps and angular-power spectra. It provides HEALPix full-sky maps, configurable analysis resolution and multipole limits, official FITS masking, temperature residuals, and figures and data exports. The application runs locally in a browser with a dedicated scientific Python runtime.
 
-The [SkyPi technical companion paper](https://doi.org/10.5281/zenodo.24098399) documents its high-resolution map and spectrum comparison construction. Fixed native π geometry, frozen observation-conditioned comparison factors, observed harmonic phase/location information, and the measurement operators are identified separately. Map-space correspondence is not presented as independent reconstruction of observed sky phases.
+The [SkyPi technical companion paper](https://doi.org/10.5281/zenodo.24098398) documents its high-resolution map and spectrum comparison construction. Fixed native π geometry, frozen observation-conditioned comparison factors, observed harmonic phase/location information, and the measurement operators are identified separately. Map-space correspondence is not presented as independent reconstruction of observed sky phases.
 
-**[Download Windows installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v4.0) · [Technical paper](https://doi.org/10.5281/zenodo.24098399)
+**[Download Windows installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v4.0) · [Technical paper](https://doi.org/10.5281/zenodo.24098398)
 
 The installer selects **11 mandatory Planck files** when the user presses Enter or chooses `0`. Nine additional Planck families are optional, including non-HFI full/HM/OE products and selected HFI full-frequency maps. The installer excludes HFI 857 GHz and HFI HM/OE split downloads. Planck FITS data are obtained separately; they are not included in the installer ZIP.
 
@@ -366,7 +459,7 @@ Published installer SHA-256: `ab8642e98b87f0a569c954305a8845dd99e77bf4acea79fd86
 
 ### Historical CMB comparison-map closure
 
-The earlier CPTG **[real-map comparison test](https://doi.org/10.5281/zenodo.22413491)** used public Planck/WMAP products under its declared map-space procedure and null controls. The reported observed–CPTG map correlation was **0.983434**. This result belongs to that earlier observed-phase, angular-envelope construction and should not be mistaken for a numerical result from the later SkyPi workbench.
+The earlier CPTG **[real-map comparison test](https://doi.org/10.5281/zenodo.22413490)** used public Planck/WMAP products under its declared map-space procedure and null controls. The reported observed–CPTG map correlation was **0.983434**. This result belongs to that earlier observed-phase, angular-envelope construction and should not be mistaken for a numerical result from the later SkyPi workbench.
 
 <p align="center">
   <img src="images/fig_visual_fitted.png" alt="Observed Planck SMICA and fitted CPTG comparison map" width="78%">
@@ -445,7 +538,7 @@ The nuclear program extends CPTG into a conserved reaction-state geometry organi
 
 The four sectors form one ordered transport-polarization architecture. The theory separates transport between sectors from the internal charge orientation required by the neutron/proton and tritium/helium-3 pairs.
 
-The **[universal parent paper](https://doi.org/10.5281/zenodo.22439971)** defines the source geometry and conservation structure. The **[computational companion](https://doi.org/10.5281/zenodo.22442178)** carries the registered construction into native PRIMAT calculations and the declared reduced-transport continuation.
+The **[universal parent paper](https://doi.org/10.5281/zenodo.22439970)** defines the source geometry and conservation structure. The **[computational companion](https://doi.org/10.5281/zenodo.22442177)** carries the registered construction into native PRIMAT calculations and the declared reduced-transport continuation.
 
 ### Native-network validation
 
@@ -461,13 +554,13 @@ The validation does not require the three codes to share identical internal curr
 
 ### Commissioning and mass-seven transport
 
-The **[commissioning paper](https://doi.org/10.5281/zenodo.22425309)** established the first complete CPTG source-to-reaction-to-rate-to-network chain through `D(p,γ)³He` and the primordial mass-seven transport problem. The published commissioning result retained the deuterium and helium controls while placing the gated lithium result at approximately `+0.90593σ` relative to the declared observational comparison.
+The **[commissioning paper](https://doi.org/10.5281/zenodo.22425308)** established the first complete CPTG source-to-reaction-to-rate-to-network chain through `D(p,γ)³He` and the primordial mass-seven transport problem. The published commissioning result retained the deuterium and helium controls while placing the gated lithium result at approximately `+0.90593σ` relative to the declared observational comparison.
 
 The current primary-network implementation separately validates the locked live mass-seven transport inside PRIMAT; all `7/7` paired coordinates pass, with a worst relative survival disagreement of `0.018083%` from the locked target and negligible non-mass-seven control shifts.
 
 ### Frozen primordial light-element results
 
-The later **[complete-coordinate PRIMAT lithium paper](https://doi.org/10.5281/zenodo.22420032)** is a distinct authority from the commissioning calculation above. At the same declared baryon/radiation coordinates and against its declared lithium observational benchmark of `(1.45 ± 0.25) × 10^-10`, it reports:
+The later **[complete-coordinate PRIMAT lithium paper](https://doi.org/10.5281/zenodo.22420031)** is a distinct authority from the commissioning calculation above. At the same declared baryon/radiation coordinates and against its declared lithium observational benchmark of `(1.45 ± 0.25) × 10^-10`, it reports:
 
 | Live PRIMAT calculation | Lithium-7 / H | Signed observational residual |
 |---|---:|---:|
@@ -476,7 +569,7 @@ The later **[complete-coordinate PRIMAT lithium paper](https://doi.org/10.5281/z
 
 The fixed isolated-channel mass-seven transport law has survival factor **exactly `1/π`**. Its realized **live-network** survival ratio is `0.318366498376685` (approximately 0.017785% above `1/π`), because the operator acts inside the evolving PRIMAT network. The observational discrepancy decreases by **94.01% in absolute sigma units**. The mass-seven gate leaves the separately monitored deuterium and helium abundances effectively unchanged; it does not constitute a recalculation of their cosmological comparison coordinates.
 
-The **[2026 frozen-output helium observational addendum](https://doi.org/10.5281/zenodo.23605265)** compares the same previously archived `Yp = 0.24576024693340703` with new published observational determinations:
+The **[2026 frozen-output helium observational addendum](https://doi.org/10.5281/zenodo.23605264)** compares the same previously archived `Yp = 0.24576024693340703` with new published observational determinations:
 
 | Helium observational reference | Observed Yp | Frozen CPTG signed residual |
 |---|---:|---:|
@@ -517,11 +610,11 @@ The repository contains both historical reduced-limit benchmarks and newer paper
 
 Download the [CPTG SkyPi installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip), extract it, and run `INSTALL_CPTG_SKYPI.cmd` on 64-bit Windows. The installer provisions a dedicated Python environment, allows the installation drive and Planck data location to be selected, and verifies existing files before downloading missing selections. **Enter** or `0` selects only the 11 mandatory files; optional Planck products require an explicit choice.
 
-For a documented comparison, preserve the source FITS and mask identities, analysis NSIDE and multipole settings, measurement-operator configuration, and exported output metadata. Consult the [SkyPi companion paper](https://doi.org/10.5281/zenodo.24098399) for interpretation of map-space and spectrum comparisons. The earlier Planck/WMAP closure procedure above is a separate historical experiment; WMAP-specific functionality is not part of the production SkyPi workbench.
+For a documented comparison, preserve the source FITS and mask identities, analysis NSIDE and multipole settings, measurement-operator configuration, and exported output metadata. Consult the [SkyPi companion paper](https://doi.org/10.5281/zenodo.24098398) for interpretation of map-space and spectrum comparisons. The earlier Planck/WMAP closure procedure above is a separate historical experiment; WMAP-specific functionality is not part of the production SkyPi workbench.
 
 ### Reproducing SPARC galaxy analyses
 
-Download the [CPTG SPARC v1.14 installer](https://github.com/CLG2025/CPTG/releases/download/v1.14/CPTG_SPARC_Workbench_v1.14.zip), extract it, and run `INSTALL_CPTG_SPARC.cmd` on 64-bit Windows. The installer configures the dedicated scientific environment and obtains the official SPARC data. Launch through the CPTG SPARC shortcut or `START_CPTG_SPARC.cmd` in the selected CPTG directory. Preserve the source-file identities, registered coefficients, analysis settings, and exported numerical evidence when reproducing the published [153-galaxy study](https://doi.org/10.5281/zenodo.23452615).
+Download the [CPTG SPARC v1.15 installer](https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip), extract it, and run `INSTALL_CPTG_SPARC.cmd` on 64-bit Windows. The installer configures the dedicated scientific environment and obtains the official SPARC data. Launch through the CPTG SPARC shortcut or `START_CPTG_SPARC.cmd` in the selected CPTG directory. Preserve the source-file identities, selected analysis settings, fresh coefficient-search records, final coefficients, numerical closure results, and exported evidence when reproducing the [current CCTS study](https://doi.org/10.5281/zenodo.25107379). For the earlier registered-coefficient study, use its corresponding [v1.14 release](https://github.com/CLG2025/CPTG/releases/tag/v1.14) and paper-specific evidence.
 
 ### Recommended workflow
 
@@ -531,7 +624,7 @@ Download the [CPTG SPARC v1.14 installer](https://github.com/CLG2025/CPTG/releas
 4. Run the documented scripts locally with the required Python/runtime environment.
 5. Compare the generated outputs with the paper tables, figures, residuals, and included evidence records.
 
-The compact `CPTG_academic_package.zip` remains the starting point for the original reduced-limit SPARC and Bullet Cluster benchmarks. Current v1.14 galaxy calculations, cross-regime cluster/compact reconstructions, cosmology comparisons, and nuclear-network validations use their corresponding current paper/release materials.
+The compact `CPTG_academic_package.zip` remains the starting point for the original reduced-limit SPARC and Bullet Cluster benchmarks. Current v1.15 CCTS galaxy calculations, cross-regime cluster/compact reconstructions, cosmology comparisons, and nuclear-network validations use their corresponding current paper/release materials.
 
 The individual publications provide the detailed evidence manifests, integrity information, commands, raw outputs, and scope limitations where those records are part of the published validation chain.
 
@@ -545,7 +638,7 @@ CPTG is tested against observations that are also commonly discussed through MON
 - **ΛCDM analyses** commonly attribute the additional galaxy- and cluster-scale gravitational response to non-baryonic matter components embedded in a cosmological model.
 - **CPTG** keeps ordinary physical sources on the material side and attributes the additional response to curvature polarization and curvature transport.
 
-The registered 153-galaxy SPARC result, reproducible in the v1.14 workbench, is presented as a CPTG support-conditioned reconstruction. Comparison models and older reduced benchmarks remain useful as external reference points, but they do not set the acceptance condition for the current cross-regime CPTG law. CPTG's fixed geometric coefficients and projection rules are not adjusted separately to win each comparison; the declared observational conditioning of each reconstruction remains explicit.
+The current [153-galaxy CCTS result](https://doi.org/10.5281/zenodo.25107379) is a support-conditioned reconstruction. CPTG and the workbench MOND reference share the signed unit-source baryonic acceleration; MOND uses a fixed acceleration constant and exponential interpolation, not optimized stellar mass-to-light ratios or external-field parameters. CPTG additionally uses measured structural support and three selected object-specific reduced coefficients. This comparison isolates different response constructions under a common source convention, not the relative best achievable fits or predictive independence of the models. Fixed geometric relations remain distinct from the selected object-specific coefficients and measured support.
 
 ---
 
@@ -566,7 +659,11 @@ Detailed evidence records belong with the paper or release that generated them. 
 
 If referencing the CPTG framework, please cite:
 
-**Carter L. Glass Jr.**, *Curvature Polarization Transport Gravity: A Unified Geometric Framework for Structure, Cosmology, and Nuclear Reactions*, [DOI: 10.5281/zenodo.23288198](https://doi.org/10.5281/zenodo.23288198).
+**Carter L. Glass Jr.**, *Curvature Polarization Transport Gravity: A Unified Geometric Framework for Structure, Cosmology, and Nuclear Reactions*, [DOI: 10.5281/zenodo.22441038](https://doi.org/10.5281/zenodo.22441038).
+
+For the current coupled galaxy formulation, cite [Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379). For the corresponding software, cite [CPTG SPARC Galaxy Workbench v1.15](https://doi.org/10.5281/zenodo.25104734).
+
+CPTG paper DOI links use Zenodo’s all-versions concept identifiers where recorded in the universal DOI register. Historical version-specific references and reports without a registered concept DOI link directly to their repository documents. For exact numerical reproduction, retain the specific version, input identities, and checksums in the evidence record.
 
 For the repository and supporting code package:
 
