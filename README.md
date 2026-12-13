@@ -56,7 +56,7 @@ CPTG is not a tunable halo-component model. In the framework, the additional res
 | **[CPTG SkyPi CMB Workbench v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** | Windows workbench for high-resolution Planck sky maps, angular-power spectra, residuals, and fixed-geometry comparison coordinates. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Companion paper](https://doi.org/10.5281/zenodo.24098398). |
 | **[CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15)** | Local Windows workbench for the compact Coupled Curvature Transport Solution (CCTS): fresh collective reconstruction, six-series profiles, signed diagnostics, mass equivalents, and Structural Mode N. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip)** · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734). |
 | **[Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379)** | Simultaneous nonlinear gravitational reconstruction of 153 primary SPARC galaxies and 3,168 native radial measurements. |
-| **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf)** | Compact, mixed-support stellar-dynamics application of CCTS with signed gravitational suppression and post-solution Structural Mode. |
+| **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256)** | Compact, mixed-support stellar-dynamics application of CCTS with signed gravitational suppression and post-solution Structural Mode. |
 | **[Current geometric π branch](https://doi.org/10.5281/zenodo.22426856)** | The current cosmological comparison-coordinate construction, with the [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) as a distinct technical reference. |
 | **[Cross-regime gravitational law](https://doi.org/10.5281/zenodo.23001480)** | Applications across galaxies, pressure-supported clusters, and compact objects under the declared source-response architecture. |
 | **[Universal geometric nuclear-reaction theory](https://doi.org/10.5281/zenodo.22439970)** | Four-sector reaction geometry and its native-network and reduced-transport validation program. |
@@ -113,14 +113,14 @@ The evidence labels below describe **what was tested**; they are not interchange
 </tr>
 </table>
 
-For the prior geometric-π formulation, see the [Version II technical reference](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG-Geometric-Pi-Branch-Cosmological-Comparison-Coordinates-v2.pdf). The separate [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) documents its comparison layer.
+For the current geometric-π formulation, see the [Version III technical reference — CPTG Geometric Pi Branch: Cosmological Comparison Coordinates](https://doi.org/10.5281/zenodo.22426856). The separate [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) documents its comparison layer.
 
 For a less technical introduction, see **[The Science Behind CPTG: A Framework of Scales for Gravity, Structure, Cosmology, and Nuclear Reactions](https://doi.org/10.5281/zenodo.22421592)**.
 
 ### Current specialized papers
 
 - **[Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379)** — current coupled galaxy formulation, collective coefficient determination, transport ablations, signed mass accounting, and post-solution structural organization.
-- **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf)** — mixed ordered and random stellar support, resolved projected kinematics, and negative geometric flux equivalents.
+- **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256)** — mixed ordered and random stellar support, resolved projected kinematics, and negative geometric flux equivalents.
 
 - **[CPTG SkyPi: Decoding the CMB — From Fixed Geometric CMB Solution to High-Resolution Planck Map and Spectrum Closure](https://doi.org/10.5281/zenodo.24098398)** — technical companion to the SkyPi workbench, distinguishing fixed π geometry from observation-conditioned inputs and measurement operations.
 - **[CPTG π Comparison Field Report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf)** — additional technical treatment of the cosmological π comparison field.
@@ -163,7 +163,7 @@ Recent additions to the public research record are summarized here; each item li
 |---|---|
 | **Compact coupled galaxy formulation** | [CCTS paper](https://doi.org/10.5281/zenodo.25107379): simultaneous field reconstruction, three object-specific coefficients, reciprocal exchange and directional transport, signed mass equivalents, and 153-galaxy validation. |
 | **December 13 — software release** | [CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15): fresh collective coefficient determination, nine signed diagnostic categories, flexible residual plots, and reproducible numerical evidence. |
-| **NGC 1277 relic galaxy** | [Resolved Dynamics of the Relic Galaxy NGC 1277](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf): extension to mixed stellar support with projected rotation and dispersion and signed geometric flux accounting. |
+| **NGC 1277 relic galaxy** | [Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256): extension to mixed stellar support with projected rotation and dispersion and signed geometric flux accounting. |
 
 ---
 
@@ -175,7 +175,7 @@ The table below is a reader-facing map of the current program. Detailed methods,
 | Program | Current status | Primary reference |
 |---|---|---|
 | **CPTG SPARC — Galaxy Workbench** | v1.15 supports all 175 original profiles; fresh collective CCTS calculations, primary sample of 153 galaxies and 3,168 measured radii, signed diagnostics, geometric/material equivalents, and Structural Mode N | [Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15) · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734) |
-| NGC 1277 | Support-conditioned CCTS reconstruction of rotation and dispersion at 31 native radii; negative outer geometric flux equivalent with uncertainty intervals spanning zero | [NGC 1277 study](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf) |
+| NGC 1277 | Support-conditioned CCTS reconstruction of rotation and dispersion at 31 native radii; negative outer geometric flux equivalent with uncertainty intervals spanning zero | [NGC 1277 study](https://doi.org/10.5281/zenodo.25165256) |
 | Milky Way | Galactic-scale geometric mass-equivalent and structural comparison using stated observational support | [Milky Way study](https://doi.org/10.5281/zenodo.23487929) |
 | Pressure-supported clusters | Seven-cluster spherical reconstruction with X-COP primary and ACCEPT sensitivity reconstruction | [Gravitational law](https://doi.org/10.5281/zenodo.23001480) |
 | Structural Mode `N` | Cross-regime post-solution structural fingerprint for galaxies, spherical clusters, and compact objects | [Structural Mode](https://doi.org/10.5281/zenodo.22436681) |
@@ -303,7 +303,7 @@ Published GitHub installer SHA-256: `72dec97f74868c1eb8dfca290e68c86b80baa870196
 
 #### Resolved dynamics of NGC 1277
 
-The [NGC 1277 study](https://github.com/CLG2025/CPTG/blob/main/research_papers/Resolved-Dynamics-of-the-Relic-Galaxy-NGC-1277.pdf) applies a compact coupled curvature-transport reconstruction to a relic galaxy with substantial ordered rotation and random stellar motion. Its adopted luminosity and material distributions, measured support, and luminosity-weighted projection yield a joint reconstruction of 31 rotation and 31 dispersion measurements. The reported nominal Structural Mode is 4.22626; rotation and dispersion RMS residuals are 10.31 and 18.75 km/s, respectively, with all 62 measurements within their marginal 2σ uncertainties.
+The [NGC 1277 study](https://doi.org/10.5281/zenodo.25165256) applies a compact coupled curvature-transport reconstruction to a relic galaxy with substantial ordered rotation and random stellar motion. Its adopted luminosity and material distributions, measured support, and luminosity-weighted projection yield a joint reconstruction of 31 rotation and 31 dispersion measurements. The reported nominal Structural Mode is 4.22626; rotation and dispersion RMS residuals are 10.31 and 18.75 km/s, respectively, with all 62 measurements within their marginal 2σ uncertainties.
 
 At the outermost measured radius (6.350 kpc), the adopted material inventory is approximately 159.64 billion solar masses and the combined gravitational flux equivalent is 115.29 billion solar masses. The nominal signed geometric flux equivalent is −44.35 billion solar masses (27.78% suppression relative to the material inventory). The uncertainty trials retain both signs; the geometric flux sensitivity range includes zero. This is a separate support-conditioned reconstruction, not part of the primary 153-galaxy SPARC sample or a standard v1.15 workbench profile.
 
@@ -399,7 +399,7 @@ See **[Curvature-Bounded Black Holes and Compact Objects in CPTG](https://doi.or
 
 CPTG cosmology begins with one native geometric π branch. Acoustic, affine-luminosity, CMB, BAO, lensing, and distance quantities are comparison projections or downstream coordinates of that native geometry rather than independent cosmologies.
 
-The [current Cosmological Comparison Coordinates reference](https://doi.org/10.5281/zenodo.22426856) and its separate [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) describe the updated technical construction; the prior Version II reference remains available in Start Here.
+The [current Cosmological Comparison Coordinates reference (Version III)](https://doi.org/10.5281/zenodo.22426856) and its separate [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) describe the updated technical construction. The geometric π branch uses the all-versions DOI so readers can access the latest published revision.
 
 ### Native, acoustic, and affine-luminosity coordinates
 
