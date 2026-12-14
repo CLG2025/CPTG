@@ -53,8 +53,8 @@ CPTG is not a tunable halo-component model. In the framework, the additional res
 
 | Featured resource | Why it matters |
 |---|---|
-| **[CPTG SkyPi CMB Workbench v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** | Windows workbench for high-resolution Planck sky maps, angular-power spectra, residuals, and fixed-geometry comparison coordinates. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Companion paper](https://doi.org/10.5281/zenodo.24098398). |
-| **[CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15)** | Local Windows workbench for the compact Coupled Curvature Transport Solution (CCTS): fresh collective reconstruction, six-series profiles, signed diagnostics, mass equivalents, and Structural Mode N. **[Download installer](https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip)** · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734). |
+| **[CPTG SkyPi CMB Workbench v4.0](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** | Windows workbench for high-resolution Planck sky maps, angular-power spectra, residuals, and fixed-geometry comparison coordinates. [Companion paper](https://doi.org/10.5281/zenodo.24098398). |
+| **[CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15)** | Local Windows workbench for the compact Coupled Curvature Transport Solution (CCTS): fresh collective reconstruction, six-series profiles, signed diagnostics, mass equivalents, and Structural Mode N. [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734). |
 | **[Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379)** | Simultaneous nonlinear gravitational reconstruction of 153 primary SPARC galaxies and 3,168 native radial measurements. |
 | **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256)** | Compact, mixed-support stellar-dynamics application of CCTS with signed gravitational suppression and post-solution Structural Mode. |
 | **[Current geometric π branch](https://doi.org/10.5281/zenodo.22426856)** | The current cosmological comparison-coordinate construction, with the [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) as a distinct technical reference. |
@@ -186,7 +186,7 @@ The table below is a reader-facing map of the current program. Detailed methods,
 | Hubble tension | Acoustic and luminosity endpoints derived as different projections of one native branch | [Hubble paper](https://doi.org/10.5281/zenodo.22429501) |
 | Cosmic standard ruler | Direct CMB-to-DESI acoustic-ruler comparison | [Standard Ruler](https://doi.org/10.5281/zenodo.22935181) |
 | Cosmological horizon | Native containment and projection treatment | [Horizon paper](https://doi.org/10.5281/zenodo.22430124) |
-| **CPTG SkyPi — CMB workbench** | High-resolution Planck temperature-map, angular-power, and residual comparisons using fixed π geometry and declared observational inputs | [SkyPi v4.0 installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip) · [Technical paper](https://doi.org/10.5281/zenodo.24098398) |
+| **CPTG SkyPi — CMB workbench** | High-resolution Planck temperature-map, angular-power, and residual comparisons using fixed π geometry and declared observational inputs | [SkyPi v4.0 release](https://github.com/CLG2025/CPTG/releases/tag/v4.0) · [Technical paper](https://doi.org/10.5281/zenodo.24098398) |
 | Earlier CMB comparison-map closure | Historical Planck/WMAP map-space closure with observed-phase inputs and null controls; reported map correlation 0.983434 | [CMB map-closure paper](https://doi.org/10.5281/zenodo.22413490) |
 | CMB Route B Option 1 | Geometry-first curvature-transport power-spectrum bridge passed CAMB, NPIPE/Plik, Planck low-ℓ, and PR4 lensing integration smoke tests; distinct from a profiled cosmological fit | Route B Option 1 validation report (June 2026) |
 | Universal nuclear-reaction theory | Four-sector foundation; PRIMAT, PArthENoPE, and PRyMordial authority chain closed/pass | [Universal nuclear theory](https://doi.org/10.5281/zenodo.22439970) |
@@ -213,12 +213,12 @@ The table below is a reader-facing map of the current program. Detailed methods,
 <tr>
 <td><strong>CPTG SkyPi CMB Workbench v4.0</strong></td>
 <td>Windows CMB analysis and visualization software: fixed geometric comparison coordinates, Planck maps, TT spectra, masks, and residuals.</td>
-<td><a href="https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip">Download installer</a> · <a href="#cptg-skypi">Scientific scope</a></td>
+<td><a href="https://github.com/CLG2025/CPTG/releases/tag/v4.0">Release and installer</a> · <a href="#cptg-skypi">Scientific scope</a></td>
 </tr>
 <tr>
 <td><strong>CPTG SPARC Galaxy Workbench v1.15</strong></td>
 <td>Local galaxy-analysis software: collective nonlinear CCTS reconstruction, fresh coefficient determination, six-series profiles, signed gravitational diagnostics, batch analysis, Structural Mode N, and CSMI.</td>
-<td><a href="https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip">Download installer</a> · <a href="#cptg-sparc">Scientific scope</a></td>
+<td><a href="https://github.com/CLG2025/CPTG/releases/tag/v1.15">Release and installer</a> · <a href="#cptg-sparc">Scientific scope</a></td>
 </tr>
 <tr>
 <td><strong>Reaction Workbench</strong></td>
@@ -295,7 +295,7 @@ At unchanged object-specific coefficients, the full coupled solution reduces the
 
 The Windows installer downloads the official SPARC rotation profiles and metadata and provisions the dedicated `cptg-sparc` Python environment within the common CPTG Miniforge installation. Calculations run locally in a browser. v1.15 is substantially more computationally demanding than v1.14; a modern multicore CPU is beneficial. High-resolution figures, native-radius CSVs, JSON summaries, signed diagnostics, search records, and integrity metadata can be exported as evidence packages.
 
-**[Download CPTG SPARC Windows installer](https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v1.15) · [Software DOI](https://doi.org/10.5281/zenodo.25104734) · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Earlier 153-galaxy study](https://doi.org/10.5281/zenodo.23452614)
+**[CPTG SPARC v1.15 release and installer](https://github.com/CLG2025/CPTG/releases/tag/v1.15)** · [Software DOI](https://doi.org/10.5281/zenodo.25104734) · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Earlier 153-galaxy study](https://doi.org/10.5281/zenodo.23452614)
 
 Published GitHub installer SHA-256: `72dec97f74868c1eb8dfca290e68c86b80baa8701964570bf52c1c6c5faedf94`.
 
@@ -445,7 +445,7 @@ The **[CPTG horizon paper](https://doi.org/10.5281/zenodo.22430124)** treats the
 
 The [SkyPi technical companion paper](https://doi.org/10.5281/zenodo.24098398) documents its high-resolution map and spectrum comparison construction. Fixed native π geometry, frozen observation-conditioned comparison factors, observed harmonic phase/location information, and the measurement operators are identified separately. Map-space correspondence is not presented as independent reconstruction of observed sky phases.
 
-**[Download Windows installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip)** · [Release notes](https://github.com/CLG2025/CPTG/releases/tag/v4.0) · [Technical paper](https://doi.org/10.5281/zenodo.24098398)
+**[SkyPi v4.0 release and installer](https://github.com/CLG2025/CPTG/releases/tag/v4.0)** · [Technical paper](https://doi.org/10.5281/zenodo.24098398)
 
 The installer selects **11 mandatory Planck files** when the user presses Enter or chooses `0`. Nine additional Planck families are optional, including non-HFI full/HM/OE products and selected HFI full-frequency maps. The installer excludes HFI 857 GHz and HFI HM/OE split downloads. Planck FITS data are obtained separately; they are not included in the installer ZIP.
 
@@ -602,13 +602,13 @@ The repository contains both historical reduced-limit benchmarks and newer paper
 
 ### Reproducing SkyPi CMB comparisons
 
-Download the [CPTG SkyPi installer](https://github.com/CLG2025/CPTG/releases/download/v4.0/CPTG_SkyPi_Installer_v4.0.zip), extract it, and run `INSTALL_CPTG_SKYPI.cmd` on 64-bit Windows. The installer provisions a dedicated Python environment, allows the installation drive and Planck data location to be selected, and verifies existing files before downloading missing selections. **Enter** or `0` selects only the 11 mandatory files; optional Planck products require an explicit choice.
+Open the [CPTG SkyPi v4.0 release](https://github.com/CLG2025/CPTG/releases/tag/v4.0), download the installer ZIP from Assets, extract it, and run `INSTALL_CPTG_SKYPI.cmd` on 64-bit Windows. The installer provisions a dedicated Python environment, allows the installation drive and Planck data location to be selected, and verifies existing files before downloading missing selections. **Enter** or `0` selects only the 11 mandatory files; optional Planck products require an explicit choice.
 
 For a documented comparison, preserve the source FITS and mask identities, analysis NSIDE and multipole settings, measurement-operator configuration, and exported output metadata. Consult the [SkyPi companion paper](https://doi.org/10.5281/zenodo.24098398) for interpretation of map-space and spectrum comparisons. The earlier Planck/WMAP closure procedure above is a separate historical experiment; WMAP-specific functionality is not part of the production SkyPi workbench.
 
 ### Reproducing SPARC galaxy analyses
 
-Download the [CPTG SPARC v1.15 installer](https://github.com/CLG2025/CPTG/releases/download/v1.15/CPTG_SPARC_Workbench_v1.15.zip), extract it, and run `INSTALL_CPTG_SPARC.cmd` on 64-bit Windows. The installer configures the dedicated scientific environment and obtains the official SPARC data. Launch through the CPTG SPARC shortcut or `START_CPTG_SPARC.cmd` in the selected CPTG directory. Preserve the source-file identities, selected analysis settings, fresh coefficient-search records, final coefficients, numerical closure results, and exported evidence when reproducing the [current CCTS study](https://doi.org/10.5281/zenodo.25107379). For the earlier registered-coefficient study, use its corresponding [v1.14 release](https://github.com/CLG2025/CPTG/releases/tag/v1.14) and paper-specific evidence.
+Open the [CPTG SPARC v1.15 release](https://github.com/CLG2025/CPTG/releases/tag/v1.15), download the installer ZIP from Assets, extract it, and run `INSTALL_CPTG_SPARC.cmd` on 64-bit Windows. The installer configures the dedicated scientific environment and obtains the official SPARC data. Launch through the CPTG SPARC shortcut or `START_CPTG_SPARC.cmd` in the selected CPTG directory. Preserve the source-file identities, selected analysis settings, fresh coefficient-search records, final coefficients, numerical closure results, and exported evidence when reproducing the [current CCTS study](https://doi.org/10.5281/zenodo.25107379). For the earlier registered-coefficient study, use its corresponding [v1.14 release](https://github.com/CLG2025/CPTG/releases/tag/v1.14) and paper-specific evidence.
 
 ### Recommended workflow
 
