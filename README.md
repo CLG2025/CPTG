@@ -456,7 +456,7 @@ Published installer SHA-256: `ab8642e98b87f0a569c954305a8845dd99e77bf4acea79fd86
 The earlier CPTG **[real-map comparison test](https://doi.org/10.5281/zenodo.22413490)** used public Planck/WMAP products under its declared map-space procedure and null controls. The reported observed–CPTG map correlation was **0.983434**. This result belongs to that earlier observed-phase, angular-envelope construction and should not be mistaken for a numerical result from the later SkyPi workbench.
 
 <p align="center">
-  <img src="images/fig_visual_fitted.png" alt="Observed Planck SMICA and fitted CPTG comparison map" width="78%">
+  <img src="images/fig_visual_fitted.png" alt="Observed Planck SMICA and fitted CPTG comparison map" width="50%">
 </p>
 
 <p align="center"><sub>Historical Planck SMICA comparison: observation-conditioned fitted CPTG map and residual, from the earlier map-closure study (not a SkyPi result).</sub></p>
