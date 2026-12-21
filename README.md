@@ -178,7 +178,7 @@ The reconstructed gravitational organization of ZF-COS-20115 (Jekyll), a compact
   </a>
 </p>
 
-<p align="center"><sub>Calculated spherical projection of Jekyll's CCTS field. The projection shows substantial radially varying curvature organization despite the small net geometric mass equivalent; negative geometric mass equivalents occur at intermediate radii. Both channels share one asinh intensity transform. No smoothing or image enhancement was applied. The black central 13.83 pc is excluded from the projection. Spherical symmetry follows from the radial solution and does not represent an independently resolved angular field. Click the image to open the full-size PNG.</sub></p>
+<p align="center"><sub>Calculated spherical projection of Jekyll's CCTS field. The projection shows substantial radially varying curvature organization despite the small net geometric mass equivalent; negative geometric mass equivalents occur at intermediate radii. Click the image to open the full-size PNG.</sub></p>
 
 **Paper:** [Resolved Dynamics of the High-Redshift Galaxy ZF-COS-20115](https://doi.org/10.5281/zenodo.22868847).
 
