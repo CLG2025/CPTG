@@ -168,6 +168,8 @@ Recent additions to the public research record are summarized here; each item li
 | **NGC 1277 relic galaxy** | [Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256): extension to mixed stellar support with projected rotation and dispersion and signed geometric flux accounting. |
 | **ZF-COS-20115 (Jekyll)** | High-redshift CCTS reconstruction across 7.968386 kpc, with 45 occupied trajectories satisfying 52 resolved kinematic constraints within imposed marginal $3\sigma$ bounds; the image visualizes its signed polarization and transport organization. |
 
+---
+
 ### ZF-COS-20115 (Jekyll): gravitational organization at high redshift
 
 The reconstructed gravitational organization of ZF-COS-20115 (Jekyll), a compact, massive quiescent galaxy observed at redshift \(z=3.7135\). The image visualizes the CCTS solution across a structural radius of 7.968386 kpc, calculated on a refined 4,801-node radial grid. It makes visible a central result: substantial, radially varying curvature polarization and curvature transport can organize the galaxy’s gravitational field while largely compensating in the net mass equivalent. The signed response includes negative geometric mass equivalents at intermediate radii. Blue shows polarization, red shows combined transport, and violet shows their overlap. The central 13.83 pc is black and excluded. Both channels share one asinh intensity transform and no smoothing or image enhancement was applied.
