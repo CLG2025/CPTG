@@ -57,6 +57,7 @@ CPTG is not a tunable halo-component model. In the framework, the additional res
 | **[CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15)** | Local Windows workbench for the compact Coupled Curvature Transport Solution (CCTS): fresh collective reconstruction, six-series profiles, signed diagnostics, mass equivalents, and Structural Mode N. [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734). |
 | **[Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379)** | Simultaneous nonlinear gravitational reconstruction of 153 primary SPARC galaxies and 3,168 native radial measurements. |
 | **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256)** | Compact, mixed-support stellar-dynamics application of CCTS with signed gravitational suppression and post-solution Structural Mode. |
+| **[Resolved Dynamics of the High-Redshift Galaxy ZF-COS-20115](https://doi.org/10.5281/zenodo.22868847)** | CCTS reconstruction of Jekyll's resolved stellar dynamics and radially organized gravitational field at $z=3.7135$, with a spherical projection of the 4,801-node solution. |
 | **[Current geometric π branch](https://doi.org/10.5281/zenodo.22426856)** | The current cosmological comparison-coordinate construction, with the [π comparison-field report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf) as a distinct technical reference. |
 | **[Cross-regime gravitational law](https://doi.org/10.5281/zenodo.23001480)** | Applications across galaxies, pressure-supported clusters, and compact objects under the declared source-response architecture. |
 | **[Universal geometric nuclear-reaction theory](https://doi.org/10.5281/zenodo.22439970)** | Four-sector reaction geometry and its native-network and reduced-transport validation program. |
@@ -121,6 +122,7 @@ For a less technical introduction, see **[The Science Behind CPTG: A Framework o
 
 - **[Galaxy Rotation Curves in CPTG: Coupled Curvature Transport Solution](https://doi.org/10.5281/zenodo.25107379)** — current coupled galaxy formulation, collective coefficient determination, transport ablations, signed mass accounting, and post-solution structural organization.
 - **[Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256)** — mixed ordered and random stellar support, resolved projected kinematics, and negative geometric flux equivalents.
+- **[Resolved Dynamics of the High-Redshift Galaxy ZF-COS-20115](https://doi.org/10.5281/zenodo.22868847)** — resolved stellar dynamics, a 4,801-node CCTS gravitational reconstruction, signed geometric mass equivalents, and the spherical organization projection.
 
 - **[CPTG SkyPi: Decoding the CMB — From Fixed Geometric CMB Solution to High-Resolution Planck Map and Spectrum Closure](https://doi.org/10.5281/zenodo.24098398)** — technical companion to the SkyPi workbench, distinguishing fixed π geometry from observation-conditioned inputs and measurement operations.
 - **[CPTG π Comparison Field Report](https://github.com/CLG2025/CPTG/blob/main/research_papers/CPTG_Pi_Comparison_Field_Report.pdf)** — additional technical treatment of the cosmological π comparison field.
@@ -164,6 +166,21 @@ Recent additions to the public research record are summarized here; each item li
 | **Compact coupled galaxy formulation** | [CCTS paper](https://doi.org/10.5281/zenodo.25107379): simultaneous field reconstruction, three object-specific coefficients, reciprocal exchange and directional transport, signed mass equivalents, and 153-galaxy validation. |
 | **December 13 — software release** | [CPTG SPARC Galaxy Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15): fresh collective coefficient determination, nine signed diagnostic categories, flexible residual plots, and reproducible numerical evidence. |
 | **NGC 1277 relic galaxy** | [Resolved Dynamics of the Relic Galaxy NGC 1277](https://doi.org/10.5281/zenodo.25165256): extension to mixed stellar support with projected rotation and dispersion and signed geometric flux accounting. |
+| **ZF-COS-20115 (Jekyll)** | High-redshift CCTS reconstruction across 7.968386 kpc, with 45 occupied trajectories satisfying 52 resolved kinematic constraints within imposed marginal $3\sigma$ bounds; the image visualizes its signed polarization and transport organization. |
+
+### ZF-COS-20115 (Jekyll): gravitational organization at high redshift
+
+The reconstructed gravitational organization of ZF-COS-20115 (Jekyll), a compact, massive quiescent galaxy observed at redshift \(z=3.7135\). The image visualizes the CCTS solution across a structural radius of 7.968386 kpc, calculated on a refined 4,801-node radial grid. It makes visible a central result: substantial, radially varying curvature polarization and curvature transport can organize the galaxy’s gravitational field while largely compensating in the net mass equivalent. The signed response includes negative geometric mass equivalents at intermediate radii. Blue shows polarization, red shows combined transport, and violet shows their overlap. The central 13.83 pc is black and excluded. Both channels share one asinh intensity transform; no smoothing or image enhancement was applied. The spherical symmetry comes from projecting the solved radial profile, not from an independently resolved angular field.
+
+<p align="center">
+  <a href="images/Jekyll_Gravitational_Organization_Full_Size.png">
+    <img src="images/Jekyll_Gravitational_Organization_Full_Size.png" alt="Spherical CCTS projection of Jekyll's radial gravitational organization, showing curvature polarization in blue, curvature transport in red, their overlap in violet, and the excluded central 13.83 pc in black" width="68%">
+  </a>
+</p>
+
+<p align="center"><sub>Calculated spherical projection of Jekyll's CCTS field. The projection shows substantial radially varying curvature organization despite the small net geometric mass equivalent; negative geometric mass equivalents occur at intermediate radii. Both channels share one asinh intensity transform. No smoothing or image enhancement was applied. The black central 13.83 pc is excluded from the projection. Spherical symmetry follows from the radial solution and does not represent an independently resolved angular field. Click the image to open the full-size PNG.</sub></p>
+
+**Paper:** [Resolved Dynamics of the High-Redshift Galaxy ZF-COS-20115](https://doi.org/10.5281/zenodo.22868847).
 
 ---
 
@@ -174,7 +191,7 @@ The table below is a reader-facing map of the current program. Detailed methods,
 
 | Program | Current status | Primary reference |
 |---|---|---|
-| **CPTG SPARC — Galaxy Workbench** | v1.15 supports all 175 original profiles; fresh collective CCTS calculations, primary sample of 153 galaxies and 3,168 measured radii, signed diagnostics, geometric/material equivalents, and Structural Mode N | [Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15) · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734) |
+| **CPTG SPARC — Galaxy Workbench** | v1.15 is the current version; v1.16 is in testing. v1.15 supports all 175 original profiles, fresh collective CCTS calculations, the primary sample of 153 galaxies and 3,168 measured radii, signed diagnostics, geometric/material equivalents, and Structural Mode N. | [Workbench v1.15](https://github.com/CLG2025/CPTG/releases/tag/v1.15) · [CCTS paper](https://doi.org/10.5281/zenodo.25107379) · [Software DOI](https://doi.org/10.5281/zenodo.25104734) |
 | NGC 1277 | Support-conditioned CCTS reconstruction of rotation and dispersion at 31 native radii; negative outer geometric flux equivalent with uncertainty intervals spanning zero | [NGC 1277 study](https://doi.org/10.5281/zenodo.25165256) |
 | Milky Way | Galactic-scale geometric mass-equivalent and structural comparison using stated observational support | [Milky Way study](https://doi.org/10.5281/zenodo.23487929) |
 | Pressure-supported clusters | Seven-cluster spherical reconstruction with X-COP primary and ACCEPT sensitivity reconstruction | [Gravitational law](https://doi.org/10.5281/zenodo.23001480) |
